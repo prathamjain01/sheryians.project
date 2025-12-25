@@ -1,0 +1,94 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Inter, system-ui, sans-serif;
+  background: radial-gradient(circle at top left, #0b1020, #000);
+  color: white;
+}
+
+.auth-container {
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.auth-box {
+  width: 380px;
+}
+
+.auth-box h2 {
+  font-size: 28px;
+  margin-bottom: 5px;
+}
+
+.auth-box p {
+  color: #aaa;
+  margin-bottom: 30px;
+}
+
+.auth-box input {
+  width: 100%;
+  background: transparent;
+  border: none;
+  border-bottom: 1px solid #444;
+  padding: 12px 0;
+  margin-bottom: 25px;
+  color: white;
+  outline: none;
+}
+
+.auth-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 14px;
+  color: #aaa;
+  margin-bottom: 30px;
+}
+
+.auth-row input {
+  width: auto;
+  margin-right: 6px;
+}
+
+.auth-box button {
+  width: 100%;
+  padding: 12px;
+  background: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: 600;
+}
+
+.auth-footer {
+  margin-top: 20px;
+  text-align: center;
+  color: #aaa;
+}
+
+select, button {
+  background: #1a1a2e;
+  color: white;
+  border: 1px solid #333;
+  padding: 8px 12px;
+  border-radius: 6px;
+}
+
+button:hover {
+  background: #2a2a4e;
+}
+
+h1 {
+  margin-bottom: 20px;
+}
+
+.card:hover {
+  transform: scale(1.02);
+  transition: 0.2s;
+}
